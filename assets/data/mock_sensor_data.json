@@ -1,0 +1,32 @@
+{
+  "current_reading": {
+    "moisture": 42.5,
+    "temperature": 24.3,
+    "humidity": 65.0,
+    "light_level": 78.0,
+    "timestamp": "2026-03-23T10:30:00Z"
+  },
+  "history": [
+    { "id": "h001", "moisture": 55.0, "temperature": 23.1, "humidity": 60.0, "light_level": 70.0, "timestamp": "2026-03-23T08:00:00Z", "notes": "" },
+    { "id": "h002", "moisture": 50.2, "temperature": 23.5, "humidity": 61.0, "light_level": 72.0, "timestamp": "2026-03-23T09:00:00Z", "notes": "" },
+    { "id": "h003", "moisture": 46.8, "temperature": 24.0, "humidity": 63.0, "light_level": 75.0, "timestamp": "2026-03-23T10:00:00Z", "notes": "" },
+    { "id": "h004", "moisture": 42.5, "temperature": 24.3, "humidity": 65.0, "light_level": 78.0, "timestamp": "2026-03-23T10:30:00Z", "notes": "Latest reading" },
+    { "id": "h005", "moisture": 70.0, "temperature": 22.8, "humidity": 58.0, "light_level": 65.0, "timestamp": "2026-03-22T09:00:00Z", "notes": "After watering" },
+    { "id": "h006", "moisture": 65.0, "temperature": 23.0, "humidity": 59.0, "light_level": 68.0, "timestamp": "2026-03-22T12:00:00Z", "notes": "" },
+    { "id": "h007", "moisture": 58.0, "temperature": 23.2, "humidity": 60.0, "light_level": 71.0, "timestamp": "2026-03-22T15:00:00Z", "notes": "" },
+    { "id": "h008", "moisture": 52.0, "temperature": 23.4, "humidity": 61.0, "light_level": 73.0, "timestamp": "2026-03-22T18:00:00Z", "notes": "" },
+    { "id": "h009", "moisture": 80.0, "temperature": 22.5, "humidity": 57.0, "light_level": 60.0, "timestamp": "2026-03-21T08:00:00Z", "notes": "Morning watering" },
+    { "id": "h010", "moisture": 72.0, "temperature": 22.9, "humidity": 58.5, "light_level": 64.0, "timestamp": "2026-03-21T12:00:00Z", "notes": "" },
+    { "id": "h011", "moisture": 63.0, "temperature": 23.3, "humidity": 60.0, "light_level": 69.0, "timestamp": "2026-03-21T16:00:00Z", "notes": "" },
+    { "id": "h012", "moisture": 55.0, "temperature": 23.6, "humidity": 61.5, "light_level": 72.0, "timestamp": "2026-03-20T10:00:00Z", "notes": "" },
+    { "id": "h013", "moisture": 48.0, "temperature": 24.1, "humidity": 63.0, "light_level": 76.0, "timestamp": "2026-03-20T14:00:00Z", "notes": "" },
+    { "id": "h014", "moisture": 38.0, "temperature": 24.5, "humidity": 64.0, "light_level": 79.0, "timestamp": "2026-03-20T18:00:00Z", "notes": "Low moisture alert" },
+    { "id": "h015", "moisture": 75.0, "temperature": 22.7, "humidity": 58.0, "light_level": 63.0, "timestamp": "2026-03-19T09:00:00Z", "notes": "Watered" }
+  ],
+  "predictions": [
+    { "hours_ahead": 6,  "predicted_moisture": 38.0, "predicted_temperature": 24.5 },
+    { "hours_ahead": 12, "predicted_moisture": 33.5, "predicted_temperature": 25.0 },
+    { "hours_ahead": 18, "predicted_moisture": 29.0, "predicted_temperature": 24.8 },
+    { "hours_ahead": 24, "predicted_moisture": 25.0, "predicted_temperature": 24.2 }
+  ]
+}
